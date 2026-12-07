@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage
+    SchemaVersion="1.0"
+    AutodeskProduct="3ds Max"
+    ProductType="Application"
+    Name="FastSTL"
+    Description="STL import with a hash weld, progress bar and Cancel; sits next to the built-in STL importer"
+    AppVersion="0.1.0"
+    FriendlyVersion="0.1.0"
+    Author="FLATHAT3D"
+    ProductCode="{8E1D2B54-6C3A-4F0E-9B71-3D5A0C2F7E19}"
+    UpgradeCode="{2A7F6C90-1B4D-4E8A-A5C3-9F0E1D2B3C47}">
+  <CompanyDetails Name="FLATHAT3D" />
+  <RuntimeRequirements OS="Win64" Platform="3ds Max" SeriesMin="2023" SeriesMax="2023" />
+
+  <Components Description="plugins parts">
+    <RuntimeRequirements OS="Win64" Platform="3ds Max" SeriesMin="2023" SeriesMax="2023" />
+    <ComponentEntry AppName="FastSTL" Version="0.1.0" ModuleName="./Contents/bin/FastSTL.dli" />
+  </Components>
+</ApplicationPackage>

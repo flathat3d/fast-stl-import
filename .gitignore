@@ -1,0 +1,5 @@
+build/
+dist/
+tests/data/
+tests/out/
+*.stl
